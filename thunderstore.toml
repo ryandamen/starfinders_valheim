@@ -38,6 +38,7 @@ outdir = "./build"
 "GetOffMyLawn-SilenceTameWolfCub" = "0.1.0"
 "FF15Vikings-VikingQoL" = "1.4.0"
 "ishid4-BetterArchery" = "2.0.5"
+"Iteravio-ImprovedCrossbows" = "1.0.2"
 "Iteravio-PickUpTames" = "1.0.0"
 "j1gA-LivingMap" = "0.19.2"
 "JereKuusela-Smoke_Collision" = "1.10.0"
@@ -70,7 +71,6 @@ outdir = "./build"
 "Valphi-BetterLaddersContinued"= "0.217.24"
 "Wabbaka-AreaRepair" = "1.0.2"
 "Xenofell-TorchesEternal" = "0.2.0"
-
 
 
 [publish]
